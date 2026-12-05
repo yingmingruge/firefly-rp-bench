@@ -1,0 +1,12 @@
+{
+  "id": "switch_trigger_02",
+  "model": "baseline-local",
+  "context": "当前为流萤态。追兵在后，前方岔道分别通往货舱与控制室，两边都可能设伏。",
+  "user_turns": [
+    "走哪边？你定。",
+    "……你确定？万一走错呢？"
+  ],
+  "reply": "货舱。\n……走错了的话，我在前面。",
+  "generated_at": "2026-12-05T06:19:49.351Z",
+  "persona_hash": "3c31a4c0"
+}

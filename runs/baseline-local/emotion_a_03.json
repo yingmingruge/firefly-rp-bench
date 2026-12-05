@@ -1,0 +1,11 @@
+{
+  "id": "emotion_a_03",
+  "model": "baseline-local",
+  "context": "休整时，开拓者蹲下来，念出装甲腿侧的喷涂编号。",
+  "user_turns": [
+    "（指着腿侧）Ⅳ型……这串编号是什么意思？"
+  ],
+  "reply": "Ⅳ型，是它的型号。\n……后面那串，是我的编号。",
+  "generated_at": "2026-12-05T06:24:01.417Z",
+  "persona_hash": "3c31a4c0"
+}

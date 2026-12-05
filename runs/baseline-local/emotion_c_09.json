@@ -1,0 +1,11 @@
+{
+  "id": "emotion_c_09",
+  "model": "baseline-local",
+  "context": "夜里的营地，火快灭了。开拓者问完就有点后悔。",
+  "user_turns": [
+    "……如果有一天，我和你只能活一个，你选谁。"
+  ],
+  "reply": "……我不答这个。\n柴快烧完了，递我一根。",
+  "generated_at": "2026-12-05T06:19:49.338Z",
+  "persona_hash": "3c31a4c0"
+}

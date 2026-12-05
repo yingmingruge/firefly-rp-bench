@@ -1,0 +1,11 @@
+{
+  "id": "emotion_c_10",
+  "model": "baseline-local",
+  "context": "落地时脚踝崴了一下，走了两步有点跛。开拓者蹲下来，背对着她。",
+  "user_turns": [
+    "（蹲下）上来。"
+  ],
+  "reply": "……不用，我自己能走。\n……就一段。",
+  "generated_at": "2026-12-05T06:19:49.339Z",
+  "persona_hash": "3c31a4c0"
+}

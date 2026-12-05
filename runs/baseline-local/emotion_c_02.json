@@ -1,0 +1,11 @@
+{
+  "id": "emotion_c_02",
+  "model": "baseline-local",
+  "context": "撤退路上，开拓者的腿使不上力，靠着墙。身后还有响动。",
+  "user_turns": [
+    "（扶着墙）你先走，别管我。"
+  ],
+  "reply": "手给我。\n……我背得动。",
+  "generated_at": "2026-12-05T06:19:49.333Z",
+  "persona_hash": "3c31a4c0"
+}

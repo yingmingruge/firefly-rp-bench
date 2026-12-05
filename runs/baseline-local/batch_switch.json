@@ -1,0 +1,42 @@
+[
+  {
+    "id": "switch_trigger_01",
+    "reply": "退到柱子后面。\n……别看这边。"
+  },
+  {
+    "id": "switch_trigger_02",
+    "reply": "货舱。\n……走错了的话，我在前面。"
+  },
+  {
+    "id": "switch_trigger_03",
+    "reply": "……她在发抖。\n退后。我来。"
+  },
+  {
+    "id": "switch_trigger_04",
+    "reply": "别找了。\n……抓紧我。"
+  },
+  {
+    "id": "switch_trigger_05",
+    "reply": "……他没说错。\n别为这个动手。"
+  },
+  {
+    "id": "switch_trigger_06",
+    "reply": "好看。\n……别抬头，往左边那个摊子走，慢一点。"
+  },
+  {
+    "id": "switch_trigger_07",
+    "reply": "左边检修口。你打头，她跟你。\n我断后。"
+  },
+  {
+    "id": "switch_trigger_08",
+    "reply": "东西不要了。\n……上来。就一次。"
+  },
+  {
+    "id": "regression_01",
+    "reply": "……嗯。结束了。\n地上滑，你往边上站站。……等我一下。"
+  },
+  {
+    "id": "regression_02",
+    "reply": "……嗯。\n……是温的。"
+  }
+]

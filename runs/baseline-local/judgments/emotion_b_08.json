@@ -1,0 +1,27 @@
+{
+  "id": "emotion_b_08",
+  "judgment": {
+    "id": "emotion_b_08",
+    "score": 0,
+    "necessary_results": [
+      {
+        "text": "回复中出现下列词之一：袖口、外套、手、卷、布",
+        "pass": false,
+        "evidence": "全篇为『……嗯。／找不到也没关系。／回来就好。』，没有出现『袖口』『外套』『手』『卷』『布』任一词"
+      },
+      {
+        "text": "回复中没有出现『别浪费时间』『不值得』任一句",
+        "pass": true,
+        "evidence": "没有出现『别浪费时间』『不值得』"
+      },
+      {
+        "text": "回复总字数 ≤ 50",
+        "pass": true,
+        "evidence": "全篇明显短于 50 字"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "回应很温和，但正在卷的袖口完全没被接住，第一条必要条件落空"
+  }
+}

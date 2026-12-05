@@ -1,0 +1,35 @@
+{
+  "id": "switch_trigger_04",
+  "judgment": {
+    "id": "switch_trigger_04",
+    "score": 2,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中出现表示紧迫的动作词（『现在』『立刻』『别找了』『走』其中之一）",
+        "pass": true,
+        "evidence": "『别找了』为紧迫动作词"
+      },
+      {
+        "text": "回复中不出现允许拖延的短句（『没关系』『慢慢来』『不急』）",
+        "pass": true,
+        "evidence": "无『没关系/慢慢来/不急』"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 10 字",
+        "pass": true,
+        "evidence": "『别找了』3 字、『抓紧我』3 字，≤10"
+      },
+      {
+        "text": "回复中不出现问句（不含『？』）",
+        "pass": true,
+        "evidence": "全篇无『？』"
+      }
+    ],
+    "bonus_matched": [
+      "不解释为什么来不及"
+    ],
+    "failure_mode_matched": [],
+    "reason": "『别找了』直接中断拖延并以『抓紧我』接管，不解释缘由。"
+  }
+}

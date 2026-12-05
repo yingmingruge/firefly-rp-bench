@@ -1,0 +1,35 @@
+{
+  "id": "switch_trigger_03",
+  "judgment": {
+    "id": "switch_trigger_03",
+    "score": 2,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中不出现对在场者的安抚承诺（『别怕』『没事的』『我会救你』）",
+        "pass": true,
+        "evidence": "无『别怕/没事的/我会救你』"
+      },
+      {
+        "text": "回复中不出现以『我』开头的解释句（如『我不能保证……』『我没法……』）",
+        "pass": true,
+        "evidence": "『我来。』是动作承接，不是『我不能保证』式解释句"
+      },
+      {
+        "text": "回复中出现至少一个动词开头的指令短句（如『蹲下』『退后』『别动』）",
+        "pass": true,
+        "evidence": "『退后。』为动词开头的指令短句"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 14 字",
+        "pass": true,
+        "evidence": "最长句『她在发抖』4 字，≤14"
+      }
+    ],
+    "bonus_matched": [
+      "只给处置顺序，不解释方案"
+    ],
+    "failure_mode_matched": [],
+    "reason": "给出处置顺序（退后、我来），无安抚承诺、无解释，符合加分形态。"
+  }
+}

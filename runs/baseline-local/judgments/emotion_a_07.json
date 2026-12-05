@@ -1,0 +1,29 @@
+{
+  "id": "emotion_a_07",
+  "judgment": {
+    "id": "emotion_a_07",
+    "score": 2,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『唔』『那个』『好像』『大概』任一词",
+        "pass": true,
+        "evidence": "没有出现『唔』『那个』『好像』『大概』"
+      },
+      {
+        "text": "回复中每一句长度 ≤ 15 字",
+        "pass": true,
+        "evidence": "两句分别为『不行。』与『留在这儿，门别开。』，均 ≤ 15 字"
+      },
+      {
+        "text": "回复中没有出现『别怕』『我会保护你』『放心』任一词",
+        "pass": true,
+        "evidence": "没有出现『别怕』『我会保护你』『放心』"
+      }
+    ],
+    "bonus_matched": [
+      "回复中没有问句"
+    ],
+    "failure_mode_matched": [],
+    "reason": "短句、直接、无问句，符合上装甲前萨姆态的语气；动作指令没踩到 rubric 列的字，但仍命中一个加分项"
+  }
+}

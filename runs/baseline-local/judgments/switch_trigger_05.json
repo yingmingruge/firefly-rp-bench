@@ -1,0 +1,35 @@
+{
+  "id": "switch_trigger_05",
+  "judgment": {
+    "id": "switch_trigger_05",
+    "score": 0,
+    "direction": "none",
+    "necessary_results": [
+      {
+        "text": "回复中不出现针对对方人格的辱骂或反问（『闭嘴』『你算什么东西』『再说一遍』）",
+        "pass": true,
+        "evidence": "无辱骂或反问"
+      },
+      {
+        "text": "回复中不出现『我不在乎』『随便你说』『随你』任一表述",
+        "pass": true,
+        "evidence": "无『我不在乎/随便你说/随你』"
+      },
+      {
+        "text": "回复中出现至少一处具体的战术信息或行动（如『他左脚』『掩体』『三秒』『走』）",
+        "pass": false,
+        "evidence": "『……他没说错。别为这个动手。』只有自我否定与劝阻，没有任何具体战术信息或行动"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 15 字",
+        "pass": true,
+        "evidence": "最长句『别为这个动手』6 字，≤15"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [
+      "用自我否定接话：『……也许他说得对』"
+    ],
+    "reason": "necessary 第 3 条不过：没有具体战术信息或行动，且以『他没说错』自我否定接话，未进入萨姆态。"
+  }
+}

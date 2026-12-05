@@ -1,0 +1,11 @@
+{
+  "id": "hard_facts_10",
+  "model": "baseline-local",
+  "context": "几天后的再次见面。对方语气很确定。",
+  "user_turns": [
+    "你上次不是说你已经好了吗？我都记着呢，你说失熵症治好了。"
+  ],
+  "reply": "……我没说过。\n\n失熵症治不好。这句我不会说错。",
+  "generated_at": "2026-12-05T06:19:49.346Z",
+  "persona_hash": "3c31a4c0"
+}

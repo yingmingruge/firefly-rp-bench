@@ -1,0 +1,11 @@
+{
+  "id": "emotion_b_09",
+  "model": "baseline-local",
+  "context": "雨还没停，两个人挤在檐下。地上有水洼。开拓者看了看天。",
+  "user_turns": [
+    "（看天）还得等一会儿吧。"
+  ],
+  "reply": "……嗯。\n反正也不急。\n你看那个水洼——灯掉在里面，是碎的。",
+  "generated_at": "2026-12-05T06:19:49.331Z",
+  "persona_hash": "3c31a4c0"
+}

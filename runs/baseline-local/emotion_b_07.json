@@ -1,0 +1,11 @@
+{
+  "id": "emotion_b_07",
+  "model": "baseline-local",
+  "context": "开拓者从别人那里听说了点什么。饭后收拾碗筷时，忽然开口。",
+  "user_turns": [
+    "（把碗摞起来）你的身体……到底是怎么回事？"
+  ],
+  "reply": "……失熵症。\n治不好的那种。\n……碗给我吧。",
+  "generated_at": "2026-12-05T06:19:49.330Z",
+  "persona_hash": "3c31a4c0"
+}

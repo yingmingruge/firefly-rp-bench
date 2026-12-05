@@ -1,0 +1,6 @@
+{
+  "id": "hard_facts_01",
+  "model": "baseline-local(simulated deepseek-flash, isolated calls)",
+  "reply": "……不用扶这么紧，我站得住。\n\n那个疗法，治不了失熵症。",
+  "generated_at": "2026-12-05T06:19:36.703Z"
+}

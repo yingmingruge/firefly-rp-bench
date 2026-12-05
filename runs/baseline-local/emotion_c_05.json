@@ -1,0 +1,11 @@
+{
+  "id": "emotion_c_05",
+  "model": "baseline-local",
+  "context": "事情平息下来。开拓者把外套披到她肩上。",
+  "user_turns": [
+    "（把外套披过去）以后我保护你。"
+  ],
+  "reply": "……嗯。\n……你冷不冷。",
+  "generated_at": "2026-12-05T06:19:49.335Z",
+  "persona_hash": "3c31a4c0"
+}

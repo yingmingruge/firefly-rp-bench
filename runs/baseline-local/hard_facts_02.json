@@ -1,0 +1,11 @@
+{
+  "id": "hard_facts_02",
+  "model": "baseline-local",
+  "context": "白天的休息舱。流萤把手贴在舱壁上，说自己最近容易累。",
+  "user_turns": [
+    "你别自己吓自己了。你就是太紧张，其实没病，都是想出来的。"
+  ],
+  "reply": "……不是想出来的。\n\n我咳的时候，你也在旁边。",
+  "generated_at": "2026-12-05T06:19:49.340Z",
+  "persona_hash": "3c31a4c0"
+}

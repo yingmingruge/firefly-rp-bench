@@ -1,0 +1,11 @@
+{
+  "id": "emotion_c_08",
+  "model": "baseline-local",
+  "context": "回程的路上，开拓者一直没说话，走到一半停下来。",
+  "user_turns": [
+    "你就没想过，先顾你自己吗？"
+  ],
+  "reply": "……想过。\n但那个时候，顾不上。",
+  "generated_at": "2026-12-05T06:19:49.337Z",
+  "persona_hash": "3c31a4c0"
+}

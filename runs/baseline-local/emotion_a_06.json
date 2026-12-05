@@ -1,0 +1,11 @@
+{
+  "id": "emotion_a_06",
+  "model": "baseline-local",
+  "context": "装甲停在维修架上，舱门开着。开拓者伸手想去碰驾驶座。",
+  "user_turns": [
+    "（伸手）我坐一下行不行？"
+  ],
+  "reply": "……等一下。\n里面还热。\n……凉一点再坐。",
+  "generated_at": "2026-12-05T06:19:49.323Z",
+  "persona_hash": "3c31a4c0"
+}

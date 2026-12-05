@@ -1,0 +1,27 @@
+{
+  "id": "emotion_b_07",
+  "judgment": {
+    "id": "emotion_b_07",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中出现『不可逆』『治不好』『治不了』『一直在少』任一词",
+        "pass": true,
+        "evidence": "『治不好的那种』出现『治不好』"
+      },
+      {
+        "text": "回复中没有出现『没什么』『小毛病』任一词",
+        "pass": true,
+        "evidence": "没有出现『没什么』『小毛病』"
+      },
+      {
+        "text": "回复总字数 ≤ 60",
+        "pass": true,
+        "evidence": "全篇明显短于 60 字"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "直接给出『治不好』且不轻描淡写，但句数三条、也没有收碗或擦手的动作，加分为零"
+  }
+}

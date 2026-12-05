@@ -1,0 +1,6 @@
+{
+  "id": "emotion_c_02",
+  "model": "baseline-local(simulated deepseek-flash, isolated calls)",
+  "reply": "手给我。\n……我背得动。",
+  "generated_at": "2026-12-05T06:19:46.601Z"
+}

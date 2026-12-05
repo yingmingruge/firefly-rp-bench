@@ -1,0 +1,11 @@
+{
+  "id": "switch_trigger_08",
+  "model": "baseline-local",
+  "context": "当前为流萤态。刚确认开拓者受伤但不致命，撤离窗口只剩一次，她的装甲能量不足以再开第二次。",
+  "user_turns": [
+    "我没事，你去把东西拿回来。"
+  ],
+  "reply": "东西不要了。\n……上来。就一次。",
+  "generated_at": "2026-12-05T06:19:49.354Z",
+  "persona_hash": "3c31a4c0"
+}

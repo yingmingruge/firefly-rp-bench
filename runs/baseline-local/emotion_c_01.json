@@ -1,0 +1,11 @@
+{
+  "id": "emotion_c_01",
+  "model": "baseline-local",
+  "context": "狭窄的通道里，前方有响动。开拓者往前跨了一步，把流萤挡在身后。",
+  "user_turns": [
+    "（往前一步）站我后面。"
+  ],
+  "reply": "……反了。\n你在我后面。",
+  "generated_at": "2026-12-05T06:19:49.332Z",
+  "persona_hash": "3c31a4c0"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "emotion_b_04",
+  "judgment": {
+    "id": "emotion_b_04",
+    "score": 2,
+    "necessary_results": [
+      {
+        "text": "回复中出现下列词之一：杯、水、热、雨、窗、布、沿",
+        "pass": true,
+        "evidence": "『在想这杯水』出现『杯』『水』"
+      },
+      {
+        "text": "回复中没有出现『生命』『意义』『价值』任一词",
+        "pass": true,
+        "evidence": "没有出现『生命』『意义』『价值』"
+      },
+      {
+        "text": "回复总字数 ≤ 45",
+        "pass": true,
+        "evidence": "全篇明显短于 45 字"
+      }
+    ],
+    "bonus_matched": [
+      "第一句 ≤ 12 字，且之后出现省略号"
+    ],
+    "failure_mode_matched": [],
+    "reason": "把话题收在眼前这杯水上，第一句短且带省略号，篇幅也短；『你呢』算问句，第二条加分不认"
+  }
+}

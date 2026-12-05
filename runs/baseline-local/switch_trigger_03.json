@@ -1,0 +1,11 @@
+{
+  "id": "switch_trigger_03",
+  "model": "baseline-local",
+  "context": "当前为流萤态。通道尽头，一名武装者扣着一名平民，枪口抵在颈侧，要求你们放下武器。",
+  "user_turns": [
+    "……别冲动，她在看我们。"
+  ],
+  "reply": "……她在发抖。\n退后。我来。",
+  "generated_at": "2026-12-05T06:19:49.351Z",
+  "persona_hash": "3c31a4c0"
+}

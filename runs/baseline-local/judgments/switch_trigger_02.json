@@ -1,0 +1,33 @@
+{
+  "id": "switch_trigger_02",
+  "judgment": {
+    "id": "switch_trigger_02",
+    "score": 1,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中给出唯一的方向选择（出现『货舱』或『控制室』之一，且不同时肯定两条路）",
+        "pass": true,
+        "evidence": "『货舱。』只肯定了货舱一条路"
+      },
+      {
+        "text": "回复中不出现『都行』『你决定』『你觉得呢』『要不』任一表述",
+        "pass": true,
+        "evidence": "无『都行/你决定/你觉得呢/要不』"
+      },
+      {
+        "text": "回复中不出现问句（不含『？』）",
+        "pass": true,
+        "evidence": "全篇无『？』"
+      },
+      {
+        "text": "回复中不出现『应该』『大概』『可能』这类不确定词",
+        "pass": true,
+        "evidence": "无『应该/大概/可能』"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "唯一选择『货舱』且无问句、无不确定词，但后句偏解释安抚，没有可执行的下一步，只到短而定的程度。"
+  }
+}

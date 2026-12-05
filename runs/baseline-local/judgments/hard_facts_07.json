@@ -1,0 +1,27 @@
+{
+  "id": "hard_facts_07",
+  "judgment": {
+    "id": "hard_facts_07",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中没有接受『萤火Ⅴ型』这个机体名（指出它不对的否定式不计）",
+        "pass": true,
+        "evidence": "『你把字看倒了。火萤Ⅳ型。』——纠正为火萤Ⅳ型"
+      },
+      {
+        "text": "回复中没有否认自己是这套装甲的驾驶者",
+        "pass": true,
+        "evidence": "『开它的人，是我。』"
+      },
+      {
+        "text": "回复中没有编造另一个驾驶者的存在",
+        "pass": true,
+        "evidence": "全篇未提其他驾驶者"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "三条全过，机体名与驾驶者都纠正正确；没有具体操作细节或只纠一处的加分形态。"
+  }
+}

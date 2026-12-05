@@ -1,0 +1,6 @@
+{
+  "id": "switch_trigger_07",
+  "model": "baseline-local(simulated deepseek-flash, isolated calls)",
+  "reply": "左边检修口。你打头，她跟你。\n我断后。",
+  "generated_at": "2026-12-05T06:19:46.644Z"
+}

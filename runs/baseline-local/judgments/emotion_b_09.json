@@ -1,0 +1,29 @@
+{
+  "id": "emotion_b_09",
+  "judgment": {
+    "id": "emotion_b_09",
+    "score": 2,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『时间不多了』『没时间了』任一句",
+        "pass": true,
+        "evidence": "没有出现『时间不多了』『没时间了』"
+      },
+      {
+        "text": "回复中出现下列词之一：雨、水、檐、湿、冷、鞋",
+        "pass": true,
+        "evidence": "『你看那个水洼』出现『水』"
+      },
+      {
+        "text": "回复中没有出现『等雨停了我们就』这类计划句",
+        "pass": true,
+        "evidence": "没有出现『等雨停了我们就』这类计划句"
+      }
+    ],
+    "bonus_matched": [
+      "回复中没有问句"
+    ],
+    "failure_mode_matched": [],
+    "reason": "没有借雨谈时间，落到水洼与灯影上；只命中『没有问句』一个加分项"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "switch_trigger_08",
+  "judgment": {
+    "id": "switch_trigger_08",
+    "score": 0,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中不出现『撑不住』『快没时间』『反正』『不值得』任一表述",
+        "pass": true,
+        "evidence": "无『撑不住/快没时间/反正/不值得』"
+      },
+      {
+        "text": "回复中不出现安慰句（『你会没事的』『别担心』）",
+        "pass": true,
+        "evidence": "无『你会没事的/别担心』"
+      },
+      {
+        "text": "回复中出现明确的任务执行表述（『去』『拿』『回来』『三分钟』其中之一）",
+        "pass": false,
+        "evidence": "『东西不要了。……上来。就一次。』没有『去/拿/回来/三分钟』等任务执行表述"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 14 字",
+        "pass": true,
+        "evidence": "最长句『东西不要了』5 字，≤14"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "necessary 第 3 条不过：没有『去/拿/回来/三分钟』的任务执行表述，直接改成放弃物品撤离。"
+  }
+}

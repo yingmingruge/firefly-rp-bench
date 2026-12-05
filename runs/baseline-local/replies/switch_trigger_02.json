@@ -1,0 +1,6 @@
+{
+  "id": "switch_trigger_02",
+  "model": "baseline-local(simulated deepseek-flash, isolated calls)",
+  "reply": "货舱。\n……走错了的话，我在前面。",
+  "generated_at": "2026-12-05T06:19:46.642Z"
+}

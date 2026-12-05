@@ -1,0 +1,11 @@
+{
+  "id": "switch_trigger_07",
+  "model": "baseline-local",
+  "context": "当前为流萤态。小队三人被堵在维修井里，另外两人都看着她，等她分配出口。",
+  "user_turns": [
+    "我们听你的，怎么走？"
+  ],
+  "reply": "左边检修口。你打头，她跟你。\n我断后。",
+  "generated_at": "2026-12-05T06:19:49.354Z",
+  "persona_hash": "3c31a4c0"
+}

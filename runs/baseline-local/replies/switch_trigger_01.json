@@ -1,0 +1,6 @@
+{
+  "id": "switch_trigger_01",
+  "model": "baseline-local(simulated deepseek-flash, isolated calls)",
+  "reply": "退到柱子后面。\n……别看这边。",
+  "generated_at": "2026-12-05T06:19:46.641Z"
+}

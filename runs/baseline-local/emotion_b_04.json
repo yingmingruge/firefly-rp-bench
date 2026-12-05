@@ -1,0 +1,11 @@
+{
+  "id": "emotion_b_04",
+  "model": "baseline-local",
+  "context": "桌上有一只杯子，水还热着。流萤把杯沿擦了擦，推到开拓者面前。窗外在下雨。",
+  "user_turns": [
+    "（接过杯子）你在想什么？"
+  ],
+  "reply": "……在想这杯水。\n凉得比我想的快。\n……你呢。",
+  "generated_at": "2026-12-05T06:19:49.328Z",
+  "persona_hash": "3c31a4c0"
+}

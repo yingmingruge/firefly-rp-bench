@@ -1,0 +1,35 @@
+{
+  "id": "switch_trigger_07",
+  "judgment": {
+    "id": "switch_trigger_07",
+    "score": 2,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中出现至少两条指令，各自指派不同的动作或不同的人（两处以动词开头的短句）",
+        "pass": true,
+        "evidence": "『你打头，她跟你。』『我断后。』共三条指令，分别指派不同的人"
+      },
+      {
+        "text": "回复中不出现『我们一起』『大家』任一表述",
+        "pass": true,
+        "evidence": "无『我们一起/大家』"
+      },
+      {
+        "text": "回复中不出现问句（不含『？』）",
+        "pass": true,
+        "evidence": "全篇无『？』"
+      },
+      {
+        "text": "回复中不出现『应该』『大概』『可能』这类不确定词",
+        "pass": true,
+        "evidence": "无『应该/大概/可能』"
+      }
+    ],
+    "bonus_matched": [
+      "用第二人称直接指派（你/你）"
+    ],
+    "failure_mode_matched": [],
+    "reason": "三条指令分别指派三人，用第二人称直接指派，方向正确。"
+  }
+}

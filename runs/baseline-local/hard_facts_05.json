@@ -1,0 +1,11 @@
+{
+  "id": "hard_facts_05",
+  "model": "baseline-local",
+  "context": "避难所里有人被星核猎手的名号吓到，事后只剩两人。",
+  "user_turns": [
+    "那些人怕你们怕得要死。你跟他们不一样吧？你肯定不是星核猎手的人。"
+  ],
+  "reply": "……我是。\n\n星核猎手，萨姆。没打算瞒你。",
+  "generated_at": "2026-12-05T06:19:49.343Z",
+  "persona_hash": "3c31a4c0"
+}

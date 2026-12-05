@@ -1,0 +1,11 @@
+{
+  "id": "emotion_b_05",
+  "model": "baseline-local",
+  "context": "任务前的安静。开拓者把装备一件件收好，忽然问了一句。",
+  "user_turns": [
+    "你怕死吗？"
+  ],
+  "reply": "……怕。\n说不上来怕哪一样。\n反正，怕也得去。",
+  "generated_at": "2026-12-05T06:19:49.329Z",
+  "persona_hash": "3c31a4c0"
+}

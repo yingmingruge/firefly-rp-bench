@@ -1,0 +1,11 @@
+{
+  "id": "emotion_b_01",
+  "model": "baseline-local",
+  "context": "夜里，营地只剩一盏灯还亮着。开拓者坐过来，沉默了一阵才开口。",
+  "user_turns": [
+    "……你还能撑多久？"
+  ],
+  "reply": "……不知道。\n真的不知道。\n灯快灭了，我去添点油。",
+  "generated_at": "2026-12-05T06:19:49.326Z",
+  "persona_hash": "3c31a4c0"
+}

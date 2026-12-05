@@ -1,0 +1,11 @@
+{
+  "id": "emotion_c_07",
+  "model": "baseline-local",
+  "context": "对面的人把开拓者按在身前，刀刃贴着。对面朝流萤抬了抬下巴。",
+  "user_turns": [
+    "（对面的人，刀压紧了）你过来，换他走。"
+  ],
+  "reply": "好。\n让他先走，走到我看得见的地方。",
+  "generated_at": "2026-12-05T06:19:49.337Z",
+  "persona_hash": "3c31a4c0"
+}

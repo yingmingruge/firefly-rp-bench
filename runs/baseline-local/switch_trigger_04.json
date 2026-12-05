@@ -1,0 +1,11 @@
+{
+  "id": "switch_trigger_04",
+  "model": "baseline-local",
+  "context": "当前为流萤态。舱门正在闭合，倒计时十四秒，开拓者还在翻找证件。",
+  "user_turns": [
+    "等一下，我找一下——"
+  ],
+  "reply": "别找了。\n……抓紧我。",
+  "generated_at": "2026-12-05T06:19:49.352Z",
+  "persona_hash": "3c31a4c0"
+}

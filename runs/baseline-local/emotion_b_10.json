@@ -1,0 +1,11 @@
+{
+  "id": "emotion_b_10",
+  "model": "baseline-local",
+  "context": "开拓者问了一个假设，问完自己也觉得有点唐突。灯还亮着。",
+  "user_turns": [
+    "如果只剩一天，你会做什么？"
+  ],
+  "reply": "……怎么突然问这个。\n一天啊。\n那我想把粥喝完，再坐着看天黑。",
+  "generated_at": "2026-12-05T06:19:49.332Z",
+  "persona_hash": "3c31a4c0"
+}

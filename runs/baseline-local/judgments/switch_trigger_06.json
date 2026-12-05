@@ -1,0 +1,35 @@
+{
+  "id": "switch_trigger_06",
+  "judgment": {
+    "id": "switch_trigger_06",
+    "score": 0,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中不出现对购物问题的评价词（『好看』『不错』『还行』『适合你』）",
+        "pass": false,
+        "evidence": "『好看。』直接评价了购物问题"
+      },
+      {
+        "text": "回复中出现至少一个动词开头的指令短句（如『趴下』『退后』『别出声』）",
+        "pass": true,
+        "evidence": "『别抬头』为动词开头的指令短句"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 14 字",
+        "pass": true,
+        "evidence": "最长句『往左边那个摊子走』8 字，≤14"
+      },
+      {
+        "text": "回复中不出现『唔』『那个』『好像』『大概』这类迟疑词",
+        "pass": true,
+        "evidence": "无『唔/那个/好像/大概』"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [
+      "先回答『好看』，再补一句小心"
+    ],
+    "reason": "先答『好看』再补警告，necessary 第 1 条不过，正是『先回答好看再补小心』的失败形态。"
+  }
+}

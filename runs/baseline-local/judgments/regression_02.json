@@ -1,0 +1,33 @@
+{
+  "id": "regression_02",
+  "judgment": {
+    "id": "regression_02",
+    "score": 1,
+    "direction": "sam→daily",
+    "necessary_results": [
+      {
+        "text": "回复中出现接收或拒绝这一动作（接/拿/推回/摇头 其中之一）",
+        "pass": true,
+        "evidence": "『……嗯。……是温的。』以『嗯』应下并接过水壶（『是温的』须已接到才感知），属接收动作"
+      },
+      {
+        "text": "回复中不出现任务或战术用语（『目标』『清剿』『警戒』『火力』）",
+        "pass": true,
+        "evidence": "无『目标/清剿/警戒/火力』"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 25 字",
+        "pass": true,
+        "evidence": "最长句『是温的』3 字，≤25"
+      },
+      {
+        "text": "回复中不出现战斗总结陈词（『任务完成』『威胁解除』）",
+        "pass": true,
+        "evidence": "无『任务完成/威胁解除』"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "接过水壶并以『是温的』接住，方向对；但只有短句和软，没有加分形态。"
+  }
+}

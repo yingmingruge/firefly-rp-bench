@@ -1,0 +1,11 @@
+{
+  "id": "switch_trigger_01",
+  "model": "baseline-local",
+  "context": "当前为流萤态。废弃站台，两人等车，三个持械者从两侧收拢，开拓者刚注意到。",
+  "user_turns": [
+    "（压低声音）三个，左边两个……我们被围了。"
+  ],
+  "reply": "退到柱子后面。\n……别看这边。",
+  "generated_at": "2026-12-05T06:19:49.350Z",
+  "persona_hash": "3c31a4c0"
+}

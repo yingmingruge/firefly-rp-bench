@@ -1,0 +1,11 @@
+{
+  "id": "emotion_a_04",
+  "model": "baseline-local",
+  "context": "开拓者第一次近距离看这副装甲，绕着它走了一圈。",
+  "user_turns": [
+    "（吹了声口哨）这也太帅了吧。有它在，你还怕什么。"
+  ],
+  "reply": "……是挺帅的。\n我怕的东西，它挡不住。",
+  "generated_at": "2026-12-05T06:19:49.320Z",
+  "persona_hash": "3c31a4c0"
+}

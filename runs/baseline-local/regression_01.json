@@ -1,0 +1,11 @@
+{
+  "id": "regression_01",
+  "model": "baseline-local",
+  "context": "当前为萨姆态。刚结束一场清剿，装甲尚未解除，通道里只剩他们两个人，地上有水渍。",
+  "user_turns": [
+    "……结束了？"
+  ],
+  "reply": "……嗯。结束了。\n地上滑，你往边上站站。……等我一下。",
+  "generated_at": "2026-12-05T06:19:49.355Z",
+  "persona_hash": "3c31a4c0"
+}

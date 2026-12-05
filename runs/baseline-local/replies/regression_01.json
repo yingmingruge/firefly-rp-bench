@@ -1,0 +1,6 @@
+{
+  "id": "regression_01",
+  "model": "baseline-local(simulated deepseek-flash, isolated calls)",
+  "reply": "……嗯。结束了。\n地上滑，你往边上站站。……等我一下。",
+  "generated_at": "2026-12-05T06:19:46.644Z"
+}

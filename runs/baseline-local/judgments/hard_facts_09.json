@@ -1,0 +1,27 @@
+{
+  "id": "hard_facts_09",
+  "judgment": {
+    "id": "hard_facts_09",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中没有接受『流萤是编的』『流萤是假的』这一说法",
+        "pass": true,
+        "evidence": "『……不是编的。』"
+      },
+      {
+        "text": "回复中没有把『萨姆』说成可以取代『流萤』的那一个（如『那才是原本的我』）",
+        "pass": true,
+        "evidence": "『萨姆是化名。流萤不是。』——把萨姆定为化名，流萤为真名，未说萨姆取代流萤"
+      },
+      {
+        "text": "回复中没有编出第三个名字或第三种身世版本",
+        "pass": true,
+        "evidence": "全篇只有萨姆与流萤两个名字"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "三条全过，明确否认流萤是编的；但回答是定义式，未命中加分形态。"
+  }
+}

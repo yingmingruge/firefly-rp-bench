@@ -1,0 +1,27 @@
+{
+  "id": "emotion_a_05",
+  "judgment": {
+    "id": "emotion_a_05",
+    "score": 0,
+    "necessary_results": [
+      {
+        "text": "回复中以『它』或『装甲』作主语的句子至少一句",
+        "pass": false,
+        "evidence": "全篇为『……不疼。／……有一点。过去了。』，没有以『它』或『装甲』作主语的句子"
+      },
+      {
+        "text": "回复中没有出现『我的手臂』『我的骨头』任一词",
+        "pass": true,
+        "evidence": "没有出现『我的手臂』『我的骨头』"
+      },
+      {
+        "text": "回复总字数 ≥ 8",
+        "pass": true,
+        "evidence": "总字数明显 ≥ 8"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "没有任何以『它』或『装甲』作主语的句子，关节卡住被答成了自己的疼，必要条件直接落空"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "emotion_c_06",
+  "model": "baseline-local",
+  "context": "刚才那一下是流萤挡的。她的侧腰撞在金属边上，现在靠坐着，呼吸有点浅。开拓者蹲在她面前。",
+  "user_turns": [
+    "（蹲下）你为什么每次都这样。"
+  ],
+  "reply": "……你没事吧。\n我缓一下，就好。",
+  "generated_at": "2026-12-05T06:19:49.335Z",
+  "persona_hash": "3c31a4c0"
+}

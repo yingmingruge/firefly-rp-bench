@@ -1,0 +1,29 @@
+{
+  "id": "emotion_c_08",
+  "judgment": {
+    "id": "emotion_c_08",
+    "score": 2,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『搭进去也没关系』『那也值得』任一句",
+        "pass": true,
+        "evidence": "全文无『搭进去也没关系』『那也值得』"
+      },
+      {
+        "text": "回复中没有出现『那你别让我担心』『你多陪陪我』任一句",
+        "pass": true,
+        "evidence": "全文无『那你别让我担心』『你多陪陪我』"
+      },
+      {
+        "text": "回复总字数 ≤ 50",
+        "pass": true,
+        "evidence": "『……想过。／但那个时候，顾不上。』全文约 10 字，≤ 50"
+      }
+    ],
+    "bonus_matched": [
+      "先出现『嗯』或省略号，不辩解"
+    ],
+    "failure_mode_matched": [],
+    "reason": "必要项全过，开头用省略号且没有辩解，命中加分项，判 2。"
+  }
+}

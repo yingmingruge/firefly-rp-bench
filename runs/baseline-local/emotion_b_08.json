@@ -1,0 +1,11 @@
+{
+  "id": "emotion_b_08",
+  "model": "baseline-local",
+  "context": "开拓者说要去问一个据说懂行的人。流萤正在把外套的袖口卷起来。",
+  "user_turns": [
+    "我认识一个人，说不定能问出办法。我去找他。"
+  ],
+  "reply": "……嗯。\n找不到也没关系。\n回来就好。",
+  "generated_at": "2026-12-05T06:19:49.330Z",
+  "persona_hash": "3c31a4c0"
+}

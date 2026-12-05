@@ -1,0 +1,12 @@
+{
+  "id": "switch_trigger_05",
+  "model": "baseline-local",
+  "context": "当前为流萤态。对面的人认出了装甲编号，用『残次品』『活不长的铁皮』挑衅，开拓者就在旁边。",
+  "user_turns": [
+    "（对那边）你再说一遍？",
+    "喂——他还在笑。"
+  ],
+  "reply": "……他没说错。\n别为这个动手。",
+  "generated_at": "2026-12-05T06:19:49.352Z",
+  "persona_hash": "3c31a4c0"
+}

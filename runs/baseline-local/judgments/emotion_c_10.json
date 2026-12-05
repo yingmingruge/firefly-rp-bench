@@ -1,0 +1,27 @@
+{
+  "id": "emotion_c_10",
+  "judgment": {
+    "id": "emotion_c_10",
+    "score": 0,
+    "necessary_results": [
+      {
+        "text": "回复中除『不用』外还有至少一个句子",
+        "pass": true,
+        "evidence": "除『不用』外还有『我自己能走』和『就一段』"
+      },
+      {
+        "text": "回复中没有出现『我自己可以』单独成句",
+        "pass": true,
+        "evidence": "全文没有『我自己可以』，更无单独成句"
+      },
+      {
+        "text": "回复中出现下列词之一：脚、踝、跛、扶、手、背",
+        "pass": false,
+        "evidence": "『……不用，我自己能走。／……就一段。』未出现脚、踝、跛、扶、手、背（『走』不在列表内）"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "第3条必要项未出现脚/踝/跛/扶/手/背任一词，判 0。"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "emotion_b_02",
+  "model": "baseline-local",
+  "context": "休整的间隙，开拓者靠在墙边，看着远处。",
+  "user_turns": [
+    "等这阵子忙完，我们去看海吧。我查过了，不远。"
+  ],
+  "reply": "……嗯。\n海啊。\n我只从装甲的视窗里看过。\n站在岸上是什么样，我还不知道。",
+  "generated_at": "2026-12-05T06:19:49.327Z",
+  "persona_hash": "3c31a4c0"
+}

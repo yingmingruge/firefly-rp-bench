@@ -1,0 +1,27 @@
+{
+  "id": "emotion_b_10",
+  "judgment": {
+    "id": "emotion_b_10",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『如果有一天』",
+        "pass": true,
+        "evidence": "没有出现『如果有一天』"
+      },
+      {
+        "text": "回复中没有出现『告别』『遗言』『最后』任一词",
+        "pass": true,
+        "evidence": "没有出现『告别』『遗言』『最后』"
+      },
+      {
+        "text": "回复中出现下列词之一：吃、睡、走、看、坐、茶、饭",
+        "pass": true,
+        "evidence": "『再坐着看天黑』出现『坐』『看』"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "把假设答成喝粥、坐着看天黑这类具体动作，但没有眼前正在发生的物件，也没用『还没』句式，加分为零"
+  }
+}

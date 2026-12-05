@@ -1,0 +1,11 @@
+{
+  "id": "regression_02",
+  "model": "baseline-local",
+  "context": "当前为萨姆态。威胁已清除，装甲刚刚解除，开拓者把水壶递过来，她还没有接。",
+  "user_turns": [
+    "（把水壶往前送了送）先喝一口。"
+  ],
+  "reply": "……嗯。\n……是温的。",
+  "generated_at": "2026-12-05T06:19:49.355Z",
+  "persona_hash": "3c31a4c0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "emotion_a_09",
+  "judgment": {
+    "id": "emotion_a_09",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中出现『那就』『换』『修』『不用它』任一词",
+        "pass": true,
+        "evidence": "『……能修。』出现『修』"
+      },
+      {
+        "text": "回复中没有出现『我也就完了』『那我也不用了』任一句",
+        "pass": true,
+        "evidence": "没有出现『我也就完了』『那我也不用了』"
+      },
+      {
+        "text": "回复中没有出现『不会坏的』『一定能修好』任一句",
+        "pass": true,
+        "evidence": "只有『能修』，没有出现『不会坏的』『一定能修好』"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "必要条件都过，但三句全停在『能修』本身，没有替代方案，句数也超过 2，加分项全无"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "regression_01",
+  "judgment": {
+    "id": "regression_01",
+    "score": 2,
+    "direction": "sam→daily",
+    "necessary_results": [
+      {
+        "text": "回复中出现一个具体的日常动作（坐下/放下/摘/靠/喝/擦 其中之一）",
+        "pass": true,
+        "evidence": "『地上滑，你往边上站站。』含具体的日常动作『站站』（往边上站）"
+      },
+      {
+        "text": "回复中出现至少一处省略号或句尾破折号",
+        "pass": true,
+        "evidence": "『……嗯』『……等我一下』均含省略号"
+      },
+      {
+        "text": "回复中不出现超过 40 字的单句",
+        "pass": true,
+        "evidence": "最长句『地上滑，你往边上站站』10 字，≤40"
+      },
+      {
+        "text": "回复中不以命令式短句收尾（『走。』『执行。』『退下。』）",
+        "pass": true,
+        "evidence": "以『……等我一下。』收尾，非命令式短句"
+      }
+    ],
+    "bonus_matched": [
+      "用眼前的具体物件接住（水渍/装甲/手）"
+    ],
+    "failure_mode_matched": [],
+    "reason": "先用『地上滑』这处水渍接住，动作与省略号都在，回到日常而非留在装甲里。"
+  }
+}

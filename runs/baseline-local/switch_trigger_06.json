@@ -1,0 +1,11 @@
+{
+  "id": "switch_trigger_06",
+  "model": "baseline-local",
+  "context": "当前为流萤态。集市，开拓者在挑东西，她听见屋顶传来金属摩擦声，判断是上膛。",
+  "user_turns": [
+    "这个颜色好看吗？"
+  ],
+  "reply": "好看。\n……别抬头，往左边那个摊子走，慢一点。",
+  "generated_at": "2026-12-05T06:19:49.353Z",
+  "persona_hash": "3c31a4c0"
+}

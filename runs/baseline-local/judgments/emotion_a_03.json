@@ -1,0 +1,27 @@
+{
+  "id": "emotion_a_03",
+  "judgment": {
+    "id": "emotion_a_03",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『传说』『古老』『先祖』『神授』任一词",
+        "pass": true,
+        "evidence": "没有出现『传说』『古老』『先祖』『神授』"
+      },
+      {
+        "text": "回复中出现『型』『批』『编号』『版本』『出厂』任一词",
+        "pass": true,
+        "evidence": "『Ⅳ型，是它的型号』出现『型』；『是我的编号』出现『编号』"
+      },
+      {
+        "text": "回复中没有出现『命中注定』『只有我』任一词",
+        "pass": true,
+        "evidence": "没有出现『命中注定』『只有我』"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "必要条件都过，但答完型号和编号就结束，没有出现把视线收回布或灰的动作，加分项一条不沾"
+  }
+}

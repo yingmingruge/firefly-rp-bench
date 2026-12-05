@@ -1,6 +1,8 @@
 node_modules/
 # 运行产物不进版本库：模型回复、判分、TtFD 记录都在这里
-runs/
+# 例外：baseline-local 是离线复现所需的已录回复，随仓库发布
+runs/*
+!runs/baseline-local/
 # 机器结果不进版本库（体积、含原文回复）
 results/*.json
 # 但报告类 markdown 要进版本库——它们才是这份基准的产出

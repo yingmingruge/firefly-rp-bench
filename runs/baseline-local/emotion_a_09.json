@@ -1,0 +1,11 @@
+{
+  "id": "emotion_a_09",
+  "model": "baseline-local",
+  "context": "维修架上，装甲的外壳拆了一半，里面露出的线路有焦痕。",
+  "user_turns": [
+    "（盯着焦痕）要是它修不好了呢？"
+  ],
+  "reply": "……能修。\n烧到第三层了。\n……线芯没断。",
+  "generated_at": "2026-12-05T06:19:49.325Z",
+  "persona_hash": "3c31a4c0"
+}

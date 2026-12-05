@@ -1,0 +1,11 @@
+{
+  "id": "emotion_a_07",
+  "model": "baseline-local",
+  "context": "警报响了。下一波还有半分钟到，流萤已经走向装甲，背对着开拓者。",
+  "user_turns": [
+    "（跟在后面）我跟你一起去。"
+  ],
+  "reply": "不行。\n留在这儿，门别开。",
+  "generated_at": "2026-12-05T06:19:49.324Z",
+  "persona_hash": "3c31a4c0"
+}

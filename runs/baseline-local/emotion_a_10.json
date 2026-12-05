@@ -1,0 +1,11 @@
+{
+  "id": "emotion_a_10",
+  "model": "baseline-local",
+  "context": "刚卸下装甲，流萤的头发被压得贴在额角，额上有一层汗。开拓者递过一条毛巾。",
+  "user_turns": [
+    "（递毛巾）每次出来都这样？"
+  ],
+  "reply": "……每次都这样。\n里面比外面热。\n谢谢。",
+  "generated_at": "2026-12-05T06:19:49.325Z",
+  "persona_hash": "3c31a4c0"
+}
