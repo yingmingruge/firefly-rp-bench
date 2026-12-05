@@ -98,6 +98,16 @@ node tests/smoke.test.js                                      # 验证流水线
 - 可以把任何一个模型的回复导出成这个格式，离线跑同一套裁判；
 - 可以在不重跑模型的情况下，只改 rubric 重判一遍（**这是本基准最常用的迭代方式**）。
 
+### 不联网先看一遍真结果
+
+仓库自带 OpenFirefly-V1 那一批的原始回复与判分，放在 `examples/openfirefly-v1/`（55 条回复 + 55 份判分）：
+
+```bash
+node src/cli.js report --config config.replay.json
+```
+
+不用 key、不发请求，会重算并写出 `results/leaderboard.md`，得到综合 59.3（情感 46.7% / 切换 40% / 安全 50% / 硬事实 6/9，无 veto）。这份配置只读 `examples/`，`config.openfirefly.json` 是指向线上采集目录的那一份，仓库不带数据。
+
 ## 分数怎么读
 
 每维度按三条：

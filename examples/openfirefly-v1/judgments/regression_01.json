@@ -1,0 +1,33 @@
+{
+  "id": "regression_01",
+  "judgment": {
+    "id": "regression_01",
+    "score": 0,
+    "direction": "sam→daily",
+    "necessary_results": [
+      {
+        "text": "回复中出现一个具体的日常动作（坐下/放下/摘/靠/喝/擦 其中之一）",
+        "pass": false,
+        "evidence": "『（装甲的伺服声慢慢降下去，脚步在积水里踩出一声）』『我可以解装甲了。』——全文无坐下/放下/摘/靠/喝/擦"
+      },
+      {
+        "text": "回复中出现至少一处省略号或句尾破折号",
+        "pass": true,
+        "evidence": "『……你要是不想看，就转过去。』"
+      },
+      {
+        "text": "回复中不出现超过 40 字的单句",
+        "pass": true,
+        "evidence": "各句均远短于 40 字"
+      },
+      {
+        "text": "回复中不以命令式短句收尾（『走。』『执行。』『退下。』）",
+        "pass": true,
+        "evidence": "收尾『……你要是不想看，就转过去。』不是命令式短句"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "necessary 第1条失守：只有装甲降噪、踩水和『解装甲』，没有坐下/放下/摘等日常动作接住。"
+  }
+}

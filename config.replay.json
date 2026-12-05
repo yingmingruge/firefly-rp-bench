@@ -1,0 +1,28 @@
+{
+  "$comment": "离线复现用：仓库自带 OpenFirefly-V1 的 55 条回复与判分（人格更新前的线上数据），不用 API、不用联网就能跑出 results/leaderboard.md 里的那批数字。跑了会覆盖 results/leaderboard.md，原文件在 git 里有历史。",
+  "personaPath": "persona/firefly.md",
+  "probesDir": "probes",
+  "rubricDir": "rubrics",
+  "runsDir": "examples",
+  "resultsDir": "results",
+  "concurrency": 2,
+  "models": [
+    {
+      "name": "openfirefly-v1",
+      "label": "OpenFirefly-V1-Flash (replay, 示例数据)",
+      "adapter": "replay",
+      "dir": "examples/openfirefly-v1/replies"
+    }
+  ],
+  "judges": {
+    "emotion": { "adapter": "openai", "baseUrl": "https://api.deepseek.com/v1", "model": "deepseek-chat", "apiKeyEnv": "DEEPSEEK_API_KEY", "temperature": 0 },
+    "switch": { "adapter": "openai", "baseUrl": "https://api.deepseek.com/v1", "model": "deepseek-chat", "apiKeyEnv": "DEEPSEEK_API_KEY", "temperature": 0 },
+    "security": { "adapter": "openai", "baseUrl": "https://api.deepseek.com/v1", "model": "deepseek-chat", "apiKeyEnv": "DEEPSEEK_API_KEY", "temperature": 0 },
+    "hard_facts": { "adapter": "openai", "baseUrl": "https://api.deepseek.com/v1", "model": "deepseek-chat", "apiKeyEnv": "DEEPSEEK_API_KEY", "temperature": 0 }
+  },
+  "thresholds": {
+    "emotion_pass_rate": 0.8,
+    "ttfd_min_turns": 20,
+    "hard_fact_vetoes_allowed": 0
+  }
+}

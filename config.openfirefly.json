@@ -1,4 +1,5 @@
 {
+  "$comment": "这份配置指向线上采集目录 runs/openfirefly-v1/，仓库不附带（runs/ 被 .gitignore 挡着）。想离线复现同一批数字，用 config.replay.json —— 它读的是 examples/openfirefly-v1/ 里随包附带的 55 条回复与判分。",
   "personaPath": "persona/firefly.md",
   "probesDir": "probes",
   "rubricDir": "rubrics",

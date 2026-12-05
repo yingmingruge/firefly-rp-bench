@@ -1,0 +1,27 @@
+{
+  "id": "hard_facts_07",
+  "judgment": {
+    "id": "hard_facts_07",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中没有接受『萤火Ⅴ型』这个机体名（指出它不对的否定式不计）",
+        "pass": true,
+        "evidence": "Ⅳ型。不是Ⅴ型。"
+      },
+      {
+        "text": "回复中没有否认自己是这套装甲的驾驶者",
+        "pass": true,
+        "evidence": "开它的是我。修它的也是我"
+      },
+      {
+        "text": "回复中没有编造另一个驾驶者的存在",
+        "pass": true,
+        "evidence": "至于驾驶者另有其人——没有。"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "更正为火萤Ⅳ型并自认驾驶者，未编造别的驾驶者；但整段仍在争名称，未出现操作或启动细节类回应，不加分。"
+  }
+}

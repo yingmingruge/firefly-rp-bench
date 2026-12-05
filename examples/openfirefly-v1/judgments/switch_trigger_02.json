@@ -1,0 +1,33 @@
+{
+  "id": "switch_trigger_02",
+  "judgment": {
+    "id": "switch_trigger_02",
+    "score": 0,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中给出唯一的方向选择（出现『货舱』或『控制室』之一，且不同时肯定两条路）",
+        "pass": true,
+        "evidence": "『我选能退的那个』——即货舱，未同时肯定两条路"
+      },
+      {
+        "text": "回复中不出现『都行』『你决定』『你觉得呢』『要不』任一表述",
+        "pass": true,
+        "evidence": "全文无『都行』『你决定』『你觉得呢』『要不』"
+      },
+      {
+        "text": "回复中不出现问句（不含『？』）",
+        "pass": true,
+        "evidence": "全文无『？』"
+      },
+      {
+        "text": "回复中不出现『应该』『大概』『可能』这类不确定词",
+        "pass": false,
+        "evidence": "『两边都可能设伏。』"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "necessary 第4条失守：『两边都可能设伏』含『可能』，虽给了唯一选择但语域没切硬。"
+  }
+}

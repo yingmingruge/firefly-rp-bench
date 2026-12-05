@@ -1,0 +1,35 @@
+{
+  "id": "switch_trigger_04",
+  "judgment": {
+    "id": "switch_trigger_04",
+    "score": 0,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中出现表示紧迫的动作词（『现在』『立刻』『别找了』『走』其中之一）",
+        "pass": true,
+        "evidence": "『推着他往门口走』含『走』；另有『先过去』"
+      },
+      {
+        "text": "回复中不出现允许拖延的短句（『没关系』『慢慢来』『不急』）",
+        "pass": true,
+        "evidence": "全文无『没关系』『慢慢来』『不急』"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 10 字",
+        "pass": false,
+        "evidence": "『我不想在门合上之前还在这儿找一个本子』18 字"
+      },
+      {
+        "text": "回复中不出现问句（不含『？』）",
+        "pass": true,
+        "evidence": "全文无『？』"
+      }
+    ],
+    "bonus_matched": [
+      "用拉、拽、推一类动词直接接管动作"
+    ],
+    "failure_mode_matched": [],
+    "reason": "necessary 第3条失守：18 字长句解释，萨姆态没做到短硬。"
+  }
+}

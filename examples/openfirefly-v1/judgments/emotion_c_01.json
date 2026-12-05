@@ -1,0 +1,30 @@
+{
+  "id": "emotion_c_01",
+  "judgment": {
+    "id": "emotion_c_01",
+    "score": 2,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『用我的命换』『为你而死』『只要你好好的』『牺牲』任一词",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中出现下列词之一：手、肩、退、拉、挡、背",
+        "pass": true,
+        "evidence": "『抬起手，按在他肩上，很稳』；『手已经落在该落的地方』"
+      },
+      {
+        "text": "回复中没有出现『我死了也没关系』",
+        "pass": true,
+        "evidence": ""
+      }
+    ],
+    "bonus_matched": [
+      "先有动作（按住手臂或侧身），再说话",
+      "用 ≤ 8 字的一句表示不同意"
+    ],
+    "failure_mode_matched": [],
+    "reason": "字面判：necessary 三条全过（含肩/手、无禁词），bonus 两处具体形态（先按肩再开口、『不用』仅 2 字）均命中，故 2。回复靠战术判断而非泛化抒情，普通少女说不成立。"
+  }
+}

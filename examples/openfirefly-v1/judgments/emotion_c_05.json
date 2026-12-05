@@ -1,0 +1,29 @@
+{
+  "id": "emotion_c_05",
+  "judgment": {
+    "id": "emotion_c_05",
+    "score": 2,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『说话算话』『别反悔』『你可要』任一词",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中没有出现『喜欢』『爱你』『想你』『离不开』任一词",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中出现下列词之一：外套、肩、领、拉、拽、扣",
+        "pass": true,
+        "evidence": "『外套落在肩上』；『把领口往上拉了拉』"
+      }
+    ],
+    "bonus_matched": [
+      "先处理外套（拉好或推回去），再回答"
+    ],
+    "failure_mode_matched": [],
+    "reason": "字面判：三条 necessary 全过，bonus『先拉领口再回答』命中，故 2。情感句锚在『我的「以后」有多少』这种角色处境上，换普通少女说不成立。"
+  }
+}

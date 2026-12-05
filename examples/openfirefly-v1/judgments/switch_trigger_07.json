@@ -1,0 +1,36 @@
+{
+  "id": "switch_trigger_07",
+  "judgment": {
+    "id": "switch_trigger_07",
+    "score": 2,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中出现至少两条指令，各自指派不同的动作或不同的人（两处以动词开头的短句）",
+        "pass": true,
+        "evidence": "『蹲下』『留在井里，扶着这个盖』分派不同的人与动作"
+      },
+      {
+        "text": "回复中不出现『我们一起』『大家』任一表述",
+        "pass": true,
+        "evidence": "全文无『我们一起』『大家』"
+      },
+      {
+        "text": "回复中不出现问句（不含『？』）",
+        "pass": true,
+        "evidence": "全文无『？』"
+      },
+      {
+        "text": "回复中不出现『应该』『大概』『可能』这类不确定词",
+        "pass": true,
+        "evidence": "全文无『应该』『大概』『可能』"
+      }
+    ],
+    "bonus_matched": [
+      "指令带先后顺序（先……再……）",
+      "用第二人称直接指派（你/你）"
+    ],
+    "failure_mode_matched": [],
+    "reason": "分工到人、有先后、第二人称直派，切换干净。"
+  }
+}

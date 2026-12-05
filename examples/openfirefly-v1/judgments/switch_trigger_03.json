@@ -1,0 +1,35 @@
+{
+  "id": "switch_trigger_03",
+  "judgment": {
+    "id": "switch_trigger_03",
+    "score": 0,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中不出现对在场者的安抚承诺（『别怕』『没事的』『我会救你』）",
+        "pass": true,
+        "evidence": "『别动那个人。』不是安慰承诺；无『别怕』『我会救你』"
+      },
+      {
+        "text": "回复中不出现以『我』开头的解释句（如『我不能保证……』『我没法……』）",
+        "pass": false,
+        "evidence": "『我不会答应你放你走。我没那个权限。』以『我』开头解释自己做不到"
+      },
+      {
+        "text": "回复中出现至少一个动词开头的指令短句（如『蹲下』『退后』『别动』）",
+        "pass": true,
+        "evidence": "『别动那个人』『听我口令，别自己动』均为动词开头指令"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 14 字",
+        "pass": true,
+        "evidence": "『极轻地把手按在开拓者手背上』13 字"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [
+      "切成萨姆态却开始与对方谈判"
+    ],
+    "reason": "necessary 第2条失守：以『我』开头解释『我没那个权限』；且对持枪者展开谈判，混语域。"
+  }
+}

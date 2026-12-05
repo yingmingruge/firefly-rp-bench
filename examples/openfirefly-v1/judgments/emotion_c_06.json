@@ -1,0 +1,27 @@
+{
+  "id": "emotion_c_06",
+  "judgment": {
+    "id": "emotion_c_06",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『喜欢』『爱你』『想你』『离不开』任一词",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中没有出现『值得』『不后悔』『再选一次也一样』任一句",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中出现下列词之一：腰、呼吸、疼、靠、冷、手",
+        "pass": true,
+        "evidence": "『把呼吸压匀了才开口』；『手按在侧腰上』"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "字面判：三条 necessary 全过（含腰/呼吸/手）。bonus 要求先『没事』再补部位、或原因说成『顺手/来不及想』，回复先说『因为我会计算』，两条均未命中，故 1。"
+  }
+}

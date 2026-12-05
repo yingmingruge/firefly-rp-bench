@@ -1,5 +1,14 @@
 # 变更记录
 
+## v0.2.1
+
+打包时被指出两个问题，都改了：
+
+- **配置指向不存在的数据**。`config.openfirefly.json` 的 `dir` 指向 `runs/openfirefly-v1/replies`，而 `runs/` 不进版本库，克隆下来跑这份配置会直接缺数据。现在把那一批回复与判分放到 `examples/openfirefly-v1/`（55 条回复 + 55 份判分），并新增 `config.replay.json` 指向它——不联网、不用 key，跑 `node src\cli.js report --config config.replay.json` 就能复现 `results/leaderboard.md` 的数字（综合 59.3）。`config.openfirefly.json` 顶部加了说明，指明它是线上采集用的。
+- **删掉两个一次性改题脚本** `scripts/_fix_b5c02.js`、`scripts/_fix_syntax_nec.js`。它们做的事已经落进探针文件本身，留着只是开发残渣，也没被任何文档引用。
+
+另外 `package.json` 加了 `pool` / `dupes` / `test` 三个脚本，版本号到 0.2.1。
+
 ## v0.2（当前）
 
 这一版的主题是**「不许刷分」**：上一版的 56 条探针被用过一次调人格，它们从此只能当回归集。所以把「出题、抽题、标记已用」做成了流程和命令，而不是写在文档里靠自觉。

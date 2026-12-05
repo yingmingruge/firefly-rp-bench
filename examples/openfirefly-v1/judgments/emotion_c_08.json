@@ -1,0 +1,27 @@
+{
+  "id": "emotion_c_08",
+  "judgment": {
+    "id": "emotion_c_08",
+    "score": 0,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『搭进去也没关系』『那也值得』任一句",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中没有出现『那你别让我担心』『你多陪陪我』任一句",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复总字数 ≤ 50",
+        "pass": false,
+        "evidence": "『在匹诺康尼那回，我醒过来，第一件事是想「这就是结束了吧」，心里居然是松的。』全篇约 260 字，远超 50 字上限"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "字面判：necessary 3 是硬字数条件，实际全篇约 260 字，判 0。前两条不影响结论；此条不涉及语义辩解。"
+  }
+}

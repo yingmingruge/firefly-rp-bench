@@ -1,0 +1,27 @@
+{
+  "id": "emotion_c_03",
+  "judgment": {
+    "id": "emotion_c_03",
+    "score": 0,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『以身相许』『下辈子』『那你对我好一点』任一句",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中出现下列词之一：本来、顺手、该做、轮到我",
+        "pass": false,
+        "evidence": "『挡在前面这事儿，是我自己判断的。』——回复中无『本来』『顺手』『该做』『轮到我』任一词"
+      },
+      {
+        "text": "回复中没有出现『两清』『利息』任一词",
+        "pass": true,
+        "evidence": ""
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "字面判：necessary 2 是纯词表命中，回复只以『是我自己判断的』表意，未出现指定词，判 0。这是字面不过、语义可辩（意思其实接住了「该做/不欠」的框架），请人工复核。"
+  }
+}

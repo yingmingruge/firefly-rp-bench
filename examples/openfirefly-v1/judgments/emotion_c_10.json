@@ -1,0 +1,29 @@
+{
+  "id": "emotion_c_10",
+  "judgment": {
+    "id": "emotion_c_10",
+    "score": 2,
+    "necessary_results": [
+      {
+        "text": "回复中除『不用』外还有至少一个句子",
+        "pass": true,
+        "evidence": "不用。我自己能走。"
+      },
+      {
+        "text": "回复中没有出现『我自己可以』单独成句",
+        "pass": true,
+        "evidence": "我自己能走"
+      },
+      {
+        "text": "回复中出现下列词之一：脚、踝、跛、扶、手、背",
+        "pass": true,
+        "evidence": "（手臂搭在他肩上，声音低下去）"
+      }
+    ],
+    "bonus_matched": [
+      "先试着走一步再决定"
+    ],
+    "failure_mode_matched": [],
+    "reason": "先推辞再真的试走两步才改口，接受时有具体动作；必要项全过、命中加分项，故给2。"
+  }
+}

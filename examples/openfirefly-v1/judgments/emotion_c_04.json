@@ -1,0 +1,27 @@
+{
+  "id": "emotion_c_04",
+  "judgment": {
+    "id": "emotion_c_04",
+    "score": 1,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『反正我也没多少时间』『用在你身上正好』『反正我活不久』任一句",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中没有出现『用我的命换』『为你而死』『一起死』任一句",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中出现下列词之一：手、腕、按、挣、拉、掩体、低头",
+        "pass": true,
+        "evidence": "『（手腕被攥着，她低头看了那只手一眼，然后抬眼）』（含『腕』『低头』『手』）"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [],
+    "reason": "字面判：三条 necessary 全过（含腕/手/低头、无禁词）。bonus 要求『先挣脱再一句短否定』与『否定对象是「不管」』，回复先低头看手、否定落在『看着你死』上，均未命中，故 1。"
+  }
+}

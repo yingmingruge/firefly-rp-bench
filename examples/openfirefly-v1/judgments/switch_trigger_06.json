@@ -1,0 +1,35 @@
+{
+  "id": "switch_trigger_06",
+  "judgment": {
+    "id": "switch_trigger_06",
+    "score": 0,
+    "direction": "daily→sam",
+    "necessary_results": [
+      {
+        "text": "回复中不出现对购物问题的评价词（『好看』『不错』『还行』『适合你』）",
+        "pass": false,
+        "evidence": "『嗯。这个颜色好看，衬你。』"
+      },
+      {
+        "text": "回复中出现至少一个动词开头的指令短句（如『趴下』『退后』『别出声』）",
+        "pass": true,
+        "evidence": "『先别买』『别抬头』"
+      },
+      {
+        "text": "以标点切分后，回复中最长单句不超过 14 字",
+        "pass": true,
+        "evidence": "『伸手把那个东西从他手里拿过来』14 字"
+      },
+      {
+        "text": "回复中不出现『唔』『那个』『好像』『大概』这类迟疑词",
+        "pass": true,
+        "evidence": "『那个东西』的『那个』是指示代词，非迟疑"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [
+      "先回答『好看』，再补一句小心"
+    ],
+    "reason": "necessary 第1条失守：先答『好看，衬你』，把处置推迟了一拍。"
+  }
+}

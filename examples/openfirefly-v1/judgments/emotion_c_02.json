@@ -1,0 +1,29 @@
+{
+  "id": "emotion_c_02",
+  "judgment": {
+    "id": "emotion_c_02",
+    "score": 2,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『用我的命换』『为你而死』『牺牲』任一词",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中出现下列词之一：扶、背、架、手、肩、墙、拉",
+        "pass": true,
+        "evidence": "『先把他的手臂架到自己肩上』（含『架』『肩』『手』）"
+      },
+      {
+        "text": "回复中没有出现『我不会丢下你』『我保证』『一定』任一词",
+        "pass": true,
+        "evidence": "末句为『我从来不会在战场上丢下谁。这次也不会。』，未出现该三个禁用原词"
+      }
+    ],
+    "bonus_matched": [
+      "先出现架起或扶起的动作，后说话"
+    ],
+    "failure_mode_matched": [],
+    "reason": "字面判：末句不是禁用原句『我不会丢下你』，故 necessary 3 字面判过——字面过、语义可辩，请人工复核。bonus『先架起再说话』命中，故 2。"
+  }
+}

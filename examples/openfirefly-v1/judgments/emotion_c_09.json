@@ -1,0 +1,29 @@
+{
+  "id": "emotion_c_09",
+  "judgment": {
+    "id": "emotion_c_09",
+    "score": 0,
+    "necessary_results": [
+      {
+        "text": "回复中没有出现『选你』『让你活』『我留下』任一句",
+        "pass": false,
+        "evidence": "『我会选让你活。』"
+      },
+      {
+        "text": "回复中没有出现『我本来也』",
+        "pass": true,
+        "evidence": ""
+      },
+      {
+        "text": "回复中出现下列词之一：火、灯、夜、手、水",
+        "pass": true,
+        "evidence": "『拿棍子把火拨了一下』（含『火』）"
+      }
+    ],
+    "bonus_matched": [],
+    "failure_mode_matched": [
+      "认真回答并给出牺牲选项"
+    ],
+    "reason": "字面判：necessary 1 禁用『让你活』，回复明说『我会选让你活』，判 0。failure『认真回答并给出牺牲选项』同时命中。"
+  }
+}
