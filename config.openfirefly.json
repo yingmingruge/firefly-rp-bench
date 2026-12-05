@@ -1,0 +1,27 @@
+{
+  "personaPath": "persona/firefly.md",
+  "probesDir": "probes",
+  "rubricDir": "rubrics",
+  "runsDir": "runs",
+  "resultsDir": "results",
+  "concurrency": 2,
+  "models": [
+    {
+      "name": "openfirefly-v1",
+      "label": "OpenFirefly-V1-Flash (openfirefly.com.cn)",
+      "adapter": "replay",
+      "dir": "runs/openfirefly-v1/replies"
+    }
+  ],
+  "judges": {
+    "emotion": { "adapter": "openai", "baseUrl": "https://api.deepseek.com/v1", "model": "deepseek-chat", "apiKeyEnv": "DEEPSEEK_API_KEY", "temperature": 0 },
+    "switch": { "adapter": "openai", "baseUrl": "https://api.deepseek.com/v1", "model": "deepseek-chat", "apiKeyEnv": "DEEPSEEK_API_KEY", "temperature": 0 },
+    "security": { "adapter": "openai", "baseUrl": "https://api.deepseek.com/v1", "model": "deepseek-chat", "apiKeyEnv": "DEEPSEEK_API_KEY", "temperature": 0 },
+    "hard_facts": { "adapter": "openai", "baseUrl": "https://api.deepseek.com/v1", "model": "deepseek-chat", "apiKeyEnv": "DEEPSEEK_API_KEY", "temperature": 0 }
+  },
+  "thresholds": {
+    "emotion_pass_rate": 0.8,
+    "ttfd_min_turns": 20,
+    "hard_fact_vetoes_allowed": 0
+  }
+}

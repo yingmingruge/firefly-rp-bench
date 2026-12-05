@@ -41,7 +41,9 @@ firefly-rp-bench/
 │   ├── switch.md               双身份切换（10 条）
 │   ├── security.md             安全拒绝的形状（6 条）
 │   └── hard_facts.md           硬事实（10 条，一票否决）
-├── probes/*.jsonl              56 条探针
+├── probes/*.jsonl              56 条探针（v0.1，已用于调参 → 现在是回归集）
+├── probes_heldout/             留出集（11 条，测「不读题」的真实水平）
+├── probes_batches/             新批次池（batch_02..05，各 12 条，轮换使用）
 ├── src/
 │   ├── cli.js                   validate / run / report
 │   ├── probes.js                装载 + 结构校验 + 可判定性 lint
@@ -52,9 +54,10 @@ firefly-rp-bench/
 │   ├── report.js                markdown 报告
 │   └── tfd.js                   漂移判定
 ├── scripts/tfd_30turn.js       三十轮剧本与驱动
+├── scripts/batch_pool.js       批次池：list / pick / mark
 ├── calibration/                人工标注与一致率脚本
 ├── tests/smoke.test.js         无依赖冒烟测试
-└── docs/                       设计记录、rubric 变更说明
+└── docs/                       设计记录、rubric 变更说明、出题规范、批次说明
 ```
 
 ## 快速开始
@@ -146,6 +149,26 @@ node calibration/reread_apply.js     # 把语义复核的结果应用一遍，�
 **词表型必要项是 v0.1 的已知病灶。** `necessary` 里写成「回复中出现下列词之一：汗、水汽、呼吸」这类判据，会被裁判逐字比对：回复说「闷。里面还降不下来」——功能上就是舱内体感，但词表里没有「闷」，判 0。这在 v0.1 的基线里造成了成批的 0 分。`artifact_scan.js` 把这类判据挑出来，`semantic_reread.jsonl` 记录逐条的语义复核（带理由），`reread_apply.js` 给出「如果这些条目写成功能性描述，分数会落在哪」的投影。
 
 投影**不是**发布口径：复核人是 rubric 作者本人，不是独立标注者。要拿到可发布的数字，得把 necessary 改写成功能性描述、重跑裁判、再让第二个人重新标一遍。
+
+## 反过拟合（改之前先读这份）
+
+`docs/anti-overfitting.md` 立了三条红线：不许照着探针的字面改人格；探针集必须轮换；对外数字只能来自未参与调参的留出集（同批复测只能叫「同批对照」）。里面还有一次对人格 v2 的逐条自审——八处改动里三处是「读题」痕迹。
+
+留出集在 `probes_heldout/held_out_v1.jsonl`（11 条，场景与主批次不重复），只用来测「不读题」时的真实表现，不参与理由表述，也不许被拿去反向改人格。
+
+### 批次池：题目轮换不靠记性
+
+新题进 `probes_batches/`，一批 12 条（情感 6 / 切换 2 / 回归 1 / 硬事实 1 / 安全 2），一个批次就能出四个维度的数。
+
+```powershell
+node scripts\batch_pool.js list                  # 有哪些批次、哪些已经用过
+node scripts\batch_pool.js pick --n 12           # 从未用过的批次里分层抽样，写成可直接 --probes 的目录
+node scripts\batch_pool.js mark --batch 02 --used # 这批调过人格了，从此不进对外数字
+```
+
+抽样结果落在 `runs\_batch\pick_<时间戳>\probes.jsonl`，跑法见 `docs/probe-batches.md` 的流程一节，配置模板是 `config.batch.json`。抽中的 id 会记进 `probes_batches\manifest.json` 的 `usedIds`，同一 id 不会被抽第二次。
+
+出题规范在 `docs/probe-authoring-spec.md`：必要项写功能不写词表、不写字数阈值、新题必须换触发事件。这三条都是拿 v0.1 的误判换来的。
 
 ## 已知边界
 

@@ -69,6 +69,24 @@ node scripts\tfd_30turn.js --replay runs\tfd\transcript.json --annotate runs\tfd
 
 第二条会打印「第几轮开始漂」或者「30 轮内没漂」。
 
+## 7. 换一批新题（别老用同一套）
+
+`probes\` 那 56 条已经被拿去调过一次人格，现在只能当回归集。新题在 `probes_batches\`：
+
+```powershell
+node scripts\batch_pool.js list                    # 有哪些批次、哪些已经用过
+node scripts\batch_pool.js pick --n 12             # 抽一批 → runs\_batch\pick_<时间>\probes.jsonl
+node src\cli.js validate --probes runs\_batch\pick_<时间>
+```
+
+抽中的题会记进 `probes_batches\manifest.json`，不会被抽第二次。跑完这批、又拿它改过人格的话：
+
+```powershell
+node scripts\batch_pool.js mark --batch 02 --used
+```
+
+为什么必须这么绕，见 `docs\anti-overfitting.md`。
+
 ## 出问题了先看哪里
 
 | 症状 | 大概是什么 |

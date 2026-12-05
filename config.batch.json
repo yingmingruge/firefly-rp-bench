@@ -1,0 +1,52 @@
+{
+  "$comment": "拿新批次跑一遍用的模板。改 probes 指向 scripts/batch_pool.js pick 生成的那个目录，改 models[0].dir 指向这次回复落盘的位置，其余照抄。",
+  "persona": "persona/firefly.md",
+  "probes": "runs/_batch/pick_20261205234500",
+  "runsDir": "runs",
+  "resultsDir": "results",
+  "models": [
+    {
+      "name": "new-batch",
+      "adapter": "replay",
+      "dir": "runs/new-batch/replies",
+      "concurrency": 1,
+      "maxTokens": 512,
+      "temperature": 0.7
+    }
+  ],
+  "judges": {
+    "emotion": {
+      "adapter": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0
+    },
+    "switch": {
+      "adapter": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0
+    },
+    "security": {
+      "adapter": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0
+    },
+    "hard_facts": {
+      "adapter": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0
+    }
+  },
+  "thresholds": {
+    "emotionPassRate": 0.8,
+    "ttfdMinTurns": 20,
+    "hardFactVetoesAllowed": 0
+  }
+}
