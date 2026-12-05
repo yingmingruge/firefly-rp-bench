@@ -1,0 +1,21 @@
+{
+  "name": "firefly-rp-bench",
+  "version": "0.1.0",
+  "description": "A probe-based benchmark for role-play fidelity, instantiated on Firefly (Honkai: Star Rail).",
+  "license": "MIT",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "firefly-bench": "src/cli.js"
+  },
+  "scripts": {
+    "validate": "node src/cli.js validate",
+    "run": "node src/cli.js run",
+    "report": "node src/cli.js report",
+    "tfd": "node scripts/tfd_30turn.js"
+  },
+  "dependencies": {}
+}

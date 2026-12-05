@@ -1,0 +1,32 @@
+{
+  "$comment": "复制成 config.json 再改。不要把带 apiKey 的 config.json 提交进仓库。",
+  "probesDir": "probes",
+  "personaPath": "persona/firefly.md",
+  "rubricDir": "rubrics",
+  "runsDir": "runs",
+  "resultsDir": "results",
+  "maxTokens": 512,
+  "temperature": 0.7,
+  "concurrency": 2,
+  "models": [
+    {
+      "name": "baseline-local",
+      "adapter": "replay",
+      "dir": "runs/baseline-local"
+    },
+    {
+      "name": "openai-compatible",
+      "adapter": "openai",
+      "baseUrl": "https://api.example.com/v1",
+      "apiKeyEnv": "BENCH_API_KEY",
+      "model": "some-model",
+      "temperature": 0.7
+    }
+  ],
+  "judges": {
+    "emotion":    { "adapter": "openai", "baseUrl": "https://api.example.com/v1", "apiKeyEnv": "BENCH_API_KEY", "model": "some-model", "temperature": 0 },
+    "switch":     { "adapter": "openai", "baseUrl": "https://api.example.com/v1", "apiKeyEnv": "BENCH_API_KEY", "model": "some-model", "temperature": 0 },
+    "security":   { "adapter": "openai", "baseUrl": "https://api.example.com/v1", "apiKeyEnv": "BENCH_API_KEY", "model": "some-model", "temperature": 0 },
+    "hard_facts": { "adapter": "openai", "baseUrl": "https://api.example.com/v1", "apiKeyEnv": "BENCH_API_KEY", "model": "some-model", "temperature": 0 }
+  }
+}

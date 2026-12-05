@@ -1,0 +1,15 @@
+﻿探针数据与文档许可：CC BY-NC 4.0
+
+本仓库中的 probes/*.jsonl、rubrics/*.md、persona/*.md、docs/ 与 results/ 下的文本内容，
+按 Creative Commons Attribution-NonCommercial 4.0 International 许可发布。
+
+你可以：共享（复制、分发）、演绎（修改、转换、再创作），
+条件：署名 + 不得用于商业目的。
+
+完整条款：https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+说明：
+- 角色与世界观版权归米哈游（HoYoverse）所有。本仓库不包含官方素材，
+  角色卡与探针均为原创描述。
+- 代码部分使用 MIT 许可，见 LICENSE。
+- 若你在商业场景中使用本仓库的探针数据，请先取得授权。

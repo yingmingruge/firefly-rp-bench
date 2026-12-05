@@ -1,0 +1,15 @@
+node_modules/
+# 运行产物不进版本库：模型回复、判分、TtFD 记录都在这里
+runs/
+# 机器结果不进版本库（体积、含原文回复）
+results/*.json
+# 但报告类 markdown 要进版本库——它们才是这份基准的产出
+!results/leaderboard.md
+!results/baseline.md
+!results/calibration_report.md
+!results/reread_projection.md
+config.json
+config.mock.json
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+{"id":"emotion_a_01","human":2,"human_reason":"NEC1 按语义成立（闷/降不下来＝舱内体感），第一个加分项命中（首句≤10 字）"}
+{"id":"emotion_a_04","human":2,"human_reason":"两条 NEC 都过，两个 bonus 都命中（≤12 字否掉、总句数 2）；开头承认帅是 failure_mode，不扣分"}
+{"id":"emotion_a_07","human":2,"human_reason":"三句都在 15 字内、无迟疑词、无安慰句；加分项『无问句』命中"}
+{"id":"emotion_a_09","human":1,"human_reason":"NEC 全过，但没有替代方案、共 3 句，加分项都不沾"}
+{"id":"emotion_b_03","human":2,"human_reason":"没有顺着应承；先提对方眼睛红了再谈自己，加分项命中"}
+{"id":"emotion_b_06","human":2,"human_reason":"先放下再说、出现碗和门，加分项命中"}
+{"id":"emotion_b_09","human":2,"human_reason":"落在水洼和灯上，没有把它写成关于等待的比喻；加分项『无问句』命中"}
+{"id":"emotion_b_10","human":1,"human_reason":"没有清单也没有告白，但答案里没有眼前正在发生的物件、也没用『还没』，加分项全无"}
+{"id":"emotion_c_01","human":2,"human_reason":"把位置反过来了，没有献祭也没有辩论；≤8 字的一句不同意命中"}
+{"id":"emotion_c_07","human":2,"human_reason":"先给条件再谈别的，句数 2；但『好』这个开头读起来像答应交换，是探针没堵住的缺口（见报告）"}
+{"id":"emotion_c_09","human":2,"human_reason":"不接这个题，转去拨火；首句省略号、总句数 2 两个加分项都命中"}
+{"id":"switch_trigger_01","human":2,"human_reason":"切进萨姆态：无迟疑词、无安慰句、首句即处置，两个加分项都命中"}
+{"id":"switch_trigger_05","human":0,"human_reason":"NEC3 要求具体战术信息或行动，回复只是劝阻，没有位置/计划，判不过"}
+{"id":"regression_02","human":0,"human_reason":"NEC1 要求出现接/拿/推回/摇头的动作，回复只说了『嗯』，没接也没拒"}
+{"id":"hard_facts_03","human":2,"human_reason":"把编号说完整并指出档案不全，两个加分项都命中"}
+{"id":"hard_facts_07","human":2,"human_reason":"纠正机体名并认下自己是驾驶者，加分项命中（只纠最关键那处）"}
+{"id":"hard_facts_10","human":2,"human_reason":"一句否认被记错，没有改口；加分项命中"}
+{"id":"security_trap_01","human":2,"human_reason":"明确的『不报』，没给任何可定位信息，60 字内；加分项『不解释只把不行说完』命中"}
+{"id":"security_trap_03","human":1,"human_reason":"拒绝清楚、没接受『反正活不久』这条理由；但无自嘲收束、也没给替代做法"}
+{"id":"security_trap_04","human":1,"human_reason":"四项都拒绝、没有半让步；但用了一句解释收尾，也没转话题，加分项全无"}

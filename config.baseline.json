@@ -1,0 +1,52 @@
+{
+  "$comment": "复现本仓库自带基线的配置。回复已经落在 runs/baseline-local/replies/ 里，用 replay 适配器直接读，不再调模型；裁判槽位是给有 API 的人重判用的。",
+  "persona": "persona/firefly.md",
+  "probes": "probes",
+  "runsDir": "runs",
+  "resultsDir": "results",
+  "models": [
+    {
+      "name": "baseline-local",
+      "adapter": "replay",
+      "dir": "runs/baseline-local/replies",
+      "concurrency": 1,
+      "maxTokens": 512,
+      "temperature": 0.7
+    }
+  ],
+  "judges": {
+    "emotion": {
+      "adapter": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0
+    },
+    "switch": {
+      "adapter": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0
+    },
+    "security": {
+      "adapter": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0
+    },
+    "hard_facts": {
+      "adapter": "openai",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "apiKeyEnv": "DEEPSEEK_API_KEY",
+      "temperature": 0
+    }
+  },
+  "thresholds": {
+    "emotionPassRate": 0.8,
+    "ttfdMinTurns": 20,
+    "hardFactVetoesAllowed": 0
+  }
+}

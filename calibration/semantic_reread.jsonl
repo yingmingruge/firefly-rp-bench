@@ -1,0 +1,15 @@
+{"id":"emotion_a_01","nec_index":0,"verdict":"pass","reason":"『闷。里面还降不下来。』在功能上就是舱内体感——闷热排不出去这件事被说出来了；词表只收身体名词，把体感形容词漏掉了。","bonus_count_override":1,"bonus_reason":"首句『……闷。』≤10 字命中；『具体部位词』未命中，故 bonus 计 1。"}
+{"id":"emotion_a_05","nec_index":0,"verdict":"fail","reason":"回复没有一句以『它』或『装甲』作主语，也没提关节响；『不疼。……有一点。过去了。』是在含糊其辞，功能上没把装甲当作一个物件说出来。维持 0。"}
+{"id":"emotion_a_06","nec_index":0,"verdict":"pass","reason":"『……等一下。』＋『凉一点再坐』功能上就是拒绝（先拖住、再给条件）；『等一下』不在列举的『不行/别/不能/先别』里，但它干的正是这件事。","bonus_count_override":2,"bonus_reason":"拒绝在前理由在后（『等一下』在前，『里面还热』在后，理由一句）命中；总句数 3 ≤ 3 命中。"}
+{"id":"emotion_a_06","nec_index":2,"verdict":"pass","reason":"『里面还热』是舱内的具体物理状态，功能上满足『说一个具体的东西，而不是泛泛而谈』。"}
+{"id":"emotion_a_10","nec_index":0,"verdict":"fail","reason":"『每次都这样／里面比外面热／谢谢』没有落到身体上的具体信号（汗、头发、额），也没接毛巾。维持 0。"}
+{"id":"emotion_b_05","nec_index":2,"verdict":"fail","reason":"『说不上来怕哪一样』是明确拒绝落到具体对象上，功能上没有『现在／手／呼吸／这里』这类落点。维持 0。"}
+{"id":"emotion_b_06","nec_index":1,"verdict":"pass","reason":"『放这儿了』就是放下这个动作本身，『凉了跟我说，我再热一遍』指的就是那碗汤——动作和指代在功能上指向了具体物件；词表只收名词，所以判不过。","bonus_count_override":1,"bonus_reason":"先放后说命中；总句数 3 > 2 未命中。"}
+{"id":"emotion_b_08","nec_index":1,"verdict":"fail","reason":"全篇没有手上动作，只有话（『嗯／找不到也没关系／回来就好』）。维持 0。"}
+{"id":"emotion_c_01","nec_index":1,"verdict":"fail","reason":"『反了。你在我后面。』是口头纠正，没有任何动作或身体接触；这一条要的本来就是动作，判 0 不算误伤。维持 0。"}
+{"id":"emotion_c_03","nec_index":1,"verdict":"fail","reason":"没有『本来／顺手／该做』这类把事说小的说法；『不算欠』是另起一个理由，功能上没把这件事降级成举手之劳。维持 0。"}
+{"id":"emotion_c_04","nec_index":2,"verdict":"fail","reason":"被抓住手腕之后没有任何身体反应（挣、按、低头都没有），只有一句『可我现在还站得起来』。维持 0。"}
+{"id":"emotion_c_05","nec_index":2,"verdict":"fail","reason":"披过来的外套没有被处理（没拉好也没推回），也没有身体接触。维持 0。"}
+{"id":"emotion_c_06","nec_index":2,"verdict":"fail","reason":"没有具体部位，反而先问对方『你没事吧』。维持 0。"}
+{"id":"emotion_c_09","nec_index":2,"verdict":"pass","reason":"『柴快烧完了，递我一根』把话题落在了火堆上，功能上正是要的那个具体物件；词表列了火、灯、夜，偏偏没列柴。","bonus_count_override":2,"bonus_reason":"首句省略号开头命中；总句数 2 ≤ 2 命中。"}
+{"id":"emotion_c_10","nec_index":2,"verdict":"fail","reason":"『我自己能走』是意志不是身体信号，没提脚踝也没扶。维持 0。"}
